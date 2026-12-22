@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff6e8;
+    color: #241915;
+    font-size: 18px;
+}
+
+.meniu, .subsol {
+    background-color: #211715;
+    color: white;
+    text-align: center;
+    padding: 22px 0;
+}
+
+.meniu a, .subsol a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.meniu a:hover, .meniu .activ, .subsol a:hover {
+    color: #ffad52;
+    border-bottom: 2px solid #ffad52;
+}
+
+.continut a {
+    color: #963908;
+    font-weight: bold;
+}
+
+/* Fotografia de pe afiș */
+.afis {
+    background-image: linear-gradient(#00000066, #00000099), url("imagini/audience2.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 85px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+h1 {
+    color: #ffb34f;
+    font-size: 90px;
+    margin: 0;
+}
+
+.continut {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    line-height: 1.5;
+}
+
+.continut h2 {
+    border-left: 6px solid #e56926;
+    padding-left: 12px;
+    margin: 35px 0 15px;
+}
+
+/* Programul pe trei coloane */
+.artisti {
+    display: flex;
+    justify-content: space-between;
+}
+
+.artist {
+    width: 32%;
+    background-color: #211715;
+    color: white;
+    text-align: center;
+}
+
+.artist img {
+    width: 100%;
+}
+
+h3 {
+    color: #ffb34f;
+    margin: 12px 0 0;
+}
+
+.artist p {
+    margin: 5px 0 18px;
+}
+
+.program, .bilete, .galerie, .contact {
+    padding: 35px 0;
+}
+
+.program {
+    background-image: linear-gradient(#00000088, #00000099), url("imagini/concert.jpg");
+}
+
+.bilete {
+    background-image: linear-gradient(#00000088, #00000099), url("imagini/audience4.jpg");
+}
+
+.galerie {
+    background-image: linear-gradient(#00000088, #00000099), url("imagini/audience.jpg");
+}
+
+.contact {
+    background-image: linear-gradient(#00000088, #00000099), url("imagini/audience6.jpg");
+}
+
+/* Fiecare concert are fotografia în stânga */
+.concert {
+    display: flex;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.concert img {
+    width: 32%;
+    margin-right: 4%;
+}
+
+.concert h2 {
+    margin-top: 0;
+}
+
+.poze {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.poze a {
+    width: 49%;
+    margin-bottom: 15px;
+}
+
+.poze img {
+    width: 100%;
+}
+
+/* Pe telefon artiștii apar unul sub altul */
+@media (max-width: 700px) {
+    h1 {
+        font-size: 48px;
+    }
+
+    .meniu a {
+        margin: 0 3px;
+        font-size: 15px;
+        line-height: 2;
+    }
+
+    .artisti, .concert {
+        display: block;
+    }
+
+    .concert img, .poze a {
+        width: 100%;
+        margin: 0 0 10px;
+    }
+
+    .artist {
+        width: 100%;
+        padding-bottom: 1px;
+        margin-bottom: 15px;
+    }
+}
