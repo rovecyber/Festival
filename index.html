@@ -3,75 +3,249 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ecou Fest | Festival</title>
+    <meta name="description" content="Ecou Fest – festival de muzică dedicat artiștilor locali, pe 17 iulie 2027, în Parcul Central din Cluj-Napoca. Program, bilete, galerie și contact.">
+    <meta name="theme-color" content="#211715">
+    <title>Ecou Fest | Festival de muzică în Cluj-Napoca</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
     <link rel="stylesheet" href="stil.css">
 </head>
 <body>
-    <div class="meniu">
-        <a href="index.html" class="activ">Festival</a>
-        <a href="program.html">Program</a>
-        <a href="bilete.html">Bilete</a>
-        <a href="galerie.html">Galerie</a>
-        <a href="contact.html">Contact</a>
-    </div>
-
-    <div class="afis">
-        <p>17 IULIE 2027</p>
-        <h1>ECOU FEST</h1>
-        <p>Parcul Central • Cluj-Napoca</p>
-    </div>
-
-    <div class="continut">
-        <h2>Despre festival</h2>
-        <p>Ecou Fest este un festival de muzică în aer liber dedicat artiștilor din Cluj și celor care vor să descopere muzică nouă.
-            Prima ediție are loc pe 17 iulie 2027, lângă lacul din Parcul Central. Începem seara cu indie rock,
-            dăm chitarele mai tare la apus și dansăm pe muzică electronică până la miezul nopții.</p>
-        <p>Toți artiștii cântă pe aceeași scenă. Între concerte ai timp să iei ceva de mâncare,
-            să te odihnești pe iarbă sau să treci pe la standul cu discuri și tricouri.</p>
-
-        <h2>Cum a apărut Ecou Fest?</h2>
-        <p>Ideea a pornit de la câțiva studenți din Cluj care se întâlneau în parc după cursuri.
-            De fiecare dată, altcineva aducea o boxă și le punea prietenilor câte o piesă descoperită recent.
-            Într-o seară, au aflat că trupa pe care o ascultau de câteva săptămâni repeta chiar în cartierul lor.
-            Niciunul dintre ei nu o văzuse vreodată live.</p>
-        <p>Așa a apărut dorința de a le oferi muzicienilor locali ocazia să cânte în fața unui public mai larg.
-            Am ales parcul în care a început totul și am păstrat ideea acelor seri între prieteni.
-            Poate vii pentru o trupă pe care o știi deja și pleci cu o piesă nouă pe care abia aștepți să o arăți cuiva.</p>
-
-        <h2>De ce „Ecou”?</h2>
-        <p>Ne-am gândit la momentul în care solistul se oprește din cântat, iar publicul duce refrenul mai departe.
-            Asta înseamnă pentru noi Ecou Fest. O piesă pornește de pe scenă, se aude din sute de voci
-            și a doua zi încă o fredonezi în drum spre casă.</p>
-
-        <h2>Cine urcă pe scenă?</h2>
-        <div class="artisti">
-            <div class="artist">
-                <img src="imagini/chitarist.jpg" alt="Chitarist în lumină albastră">
-                <h3>Vlad Nori</h3>
-                <p>Indie rock</p>
-            </div>
-            <div class="artist">
-                <img src="imagini/artist-band1.jpg" alt="Solist rock la microfon">
-                <h3>Nord</h3>
-                <p>Rock alternativ</p>
-            </div>
-            <div class="artist">
-                <img src="imagini/artist-dj1.jpg" alt="DJ la pupitru">
-                <h3>DJ Radu</h3>
-                <p>Muzică electronică</p>
+    <!-- Meniul Bootstrap se restrânge pe mobil. Linkurile duc la ID-urile secțiunilor. -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top meniu" aria-label="Navigare principală">
+        <div class="container">
+            <a class="navbar-brand logo" href="index.html">
+                <i class="bi bi-soundwave" aria-hidden="true"></i> ECOU<span>FEST</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuFestival" aria-controls="meniuFestival" aria-expanded="false" aria-label="Deschide meniul">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="meniuFestival">
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#festival">Festival</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bilete">Bilete</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galerie">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
             </div>
         </div>
-        <p><a href="program.html">Vezi orele concertelor</a></p>
+    </nav>
 
-        <h2>Înainte să pleci spre parc</h2>
-        <p>Deschidem porțile la ora 17:00, dinspre Cluj Arena. Biletele se vând la intrare.
-            Dacă ești student, ia cu tine legitimația pentru reducerea de 20 de lei.</p>
-        <a href="bilete.html">Prețuri și reguli de acces</a>
-    </div>
+    <!-- Header: carusel Bootstrap cu cinci fotografii și controale. -->
+    <header id="acasa">
+        <div id="caruselEcou" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000" aria-label="Fotografii de festival">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#caruselEcou" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imaginea 1"></button>
+                <button type="button" data-bs-target="#caruselEcou" data-bs-slide-to="1" aria-label="Imaginea 2"></button>
+                <button type="button" data-bs-target="#caruselEcou" data-bs-slide-to="2" aria-label="Imaginea 3"></button>
+                <button type="button" data-bs-target="#caruselEcou" data-bs-slide-to="3" aria-label="Imaginea 4"></button>
+                <button type="button" data-bs-target="#caruselEcou" data-bs-slide-to="4" aria-label="Imaginea 5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="imagini/audience2.jpg" class="d-block w-100" alt="Mulțime în fața unei scene de concert"></div>
+                <div class="carousel-item"><img src="imagini/concert.jpg" class="d-block w-100" alt="Scenă de concert în lumină aurie"></div>
+                <div class="carousel-item"><img src="imagini/audience4.jpg" class="d-block w-100" alt="Mâini din public formând o inimă"></div>
+                <div class="carousel-item"><img src="imagini/audience5.jpg" class="d-block w-100" alt="Reflectoare deasupra mulțimii la concert"></div>
+                <div class="carousel-item"><img src="imagini/audience.jpg" class="d-block w-100" alt="Spectatori bucurându-se de muzică live"></div>
+            </div>
+            <div class="afis">
+                <p class="mb-2">17 IULIE 2027</p>
+                <h1 class="mb-2">ECOU FEST</h1>
+                <p class="mb-4">Parcul Central • Cluj-Napoca</p>
+                <a class="btn btn-ecou" href="#program">Descoperă programul</a>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselEcou" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Imaginea precedentă</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselEcou" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Imaginea următoare</span>
+            </button>
+        </div>
+    </header>
 
-    <div class="subsol">
-        <p>Ecou Fest • Cluj-Napoca • 17 iulie 2027</p>
-        <a href="contact.html">Contact</a>
-    </div>
+    <main>
+        <!-- Secțiune cu două coloane. -->
+        <section id="festival" class="sectiune">
+            <div class="container">
+                <h2>Despre festival</h2>
+                <div class="row g-4 align-items-center">
+                    <div class="col-12 col-md-7">
+                        <p>Ecou Fest este un festival de muzică în aer liber dedicat artiștilor din Cluj și celor care vor să descopere muzică nouă. Prima ediție are loc pe 17 iulie 2027, lângă lacul din Parcul Central. Începem seara cu indie rock, dăm chitarele mai tare la apus și dansăm pe muzică electronică până la miezul nopții.</p>
+                        <p>Toți artiștii cântă pe aceeași scenă. Între concerte ai timp să iei ceva de mâncare, să te odihnești pe iarbă sau să treci pe la standul cu discuri și tricouri.</p>
+                        <h3>Cum a apărut Ecou Fest?</h3>
+                        <p>Ideea a pornit de la câțiva studenți din Cluj care se întâlneau în parc după cursuri. De fiecare dată, altcineva aducea o boxă și le punea prietenilor câte o piesă descoperită recent. Într-o seară, au aflat că trupa pe care o ascultau de câteva săptămâni repeta chiar în cartierul lor. Niciunul dintre ei nu o văzuse vreodată live.</p>
+                        <p>Așa a apărut dorința de a le oferi muzicienilor locali ocazia să cânte în fața unui public mai larg. Am ales parcul în care a început totul și am păstrat ideea acelor seri între prieteni. Poate vii pentru o trupă pe care o știi deja și pleci cu o piesă nouă pe care abia aștepți să o arăți cuiva.</p>
+                    </div>
+                    <div class="col-12 col-md-5">
+                        <img src="imagini/audience6.jpg" alt="Publicul la un concert de muzică" class="img-fluid foto-despre">
+                        <h3 class="mt-4">De ce „Ecou”?</h3>
+                        <p class="mb-0">Ne-am gândit la momentul în care solistul se oprește din cântat, iar publicul duce refrenul mai departe. Asta înseamnă pentru noi Ecou Fest. O piesă pornește de pe scenă, se aude din sute de voci și a doua zi încă o fredonezi în drum spre casă.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secțiune cu trei carduri Bootstrap, prețuri și badge-uri. -->
+        <section id="program" class="sectiune sectiune-alternativa">
+            <div class="container">
+                <h2>Programul festivalului</h2>
+                <p>Porțile se deschid la ora 17:00. După ce primești brățara, poți vizita standurile de lângă lac. La 18:15 are loc deschiderea festivalului.</p>
+                <p>Toate cele trei concerte sunt incluse în același bilet.</p>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 artist">
+                            <img src="imagini/chitarist.jpg" class="card-img-top" alt="Vlad Nori, chitarist pe scenă">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge text-bg-warning align-self-start mb-2">Reducere studenți</span>
+                                <h3 class="card-title">Vlad Nori</h3>
+                                <p class="gen mb-2">Indie rock • 18:30 – 19:30</p>
+                                <p class="card-text">Vlad e un cântăreț și chitarist din Cluj care și-a scris primele piese în camera de cămin. În cântecele lui se regăsesc prieteniile din facultate, dorul de casă și plimbările târzii prin oraș.</p>
+                                <p class="card-text">Deschide seara cu două piese acustice și prezintă în premieră piesa „Pe mal”, alături de colegii săi la bas și tobe.</p>
+                                <div class="mt-auto pret">Bilet festival: 60 lei<br><span>Studenți: 40 lei</span></div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 artist">
+                            <img src="imagini/artist-band1.jpg" class="card-img-top" alt="Solistul trupei Nord la microfon">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge text-bg-warning align-self-start mb-2">Reducere studenți</span>
+                                <h3 class="card-title">Nord</h3>
+                                <p class="gen mb-2">Rock alternativ • 20:00 – 21:30</p>
+                                <p class="card-text">Cei patru membri ai trupei s-au cunoscut la un concurs de muzică pentru liceeni. Astăzi îi recunoști după chitarele puternice și refrenele pe care le cântă toți patru.</p>
+                                <p class="card-text">Trupa clujeană revine după un turneu prin țară. La bis, publicul alege prin aplauze între „Drum de noapte” și „Acasă”.</p>
+                                <div class="mt-auto pret">Bilet festival: 60 lei<br><span>Studenți: 40 lei</span></div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100 artist">
+                            <img src="imagini/artist-dj1.jpg" class="card-img-top" alt="DJ Radu la pupitrul de mixaj">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge text-bg-warning align-self-start mb-2">Reducere studenți</span>
+                                <h3 class="card-title">DJ Radu</h3>
+                                <p class="gen mb-2">Muzică electronică • 22:00 – 00:00</p>
+                                <p class="card-text">Radu a început să mixeze la petrecerile studențești. Strecoară printre ritmurile de house sunete din oraș, de la clopoțelul tramvaiului până la ploaia pe asfalt.</p>
+                                <p class="card-text">Setul începe cu un remix al piesei care a deschis festivalul, iar ultima jumătate de oră este dedicată producțiilor proprii.</p>
+                                <div class="mt-auto pret">Bilet festival: 60 lei<br><span>Studenți: 40 lei</span></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bilete" class="sectiune">
+            <div class="container">
+                <h2>Bilete și acces</h2>
+                <p>Ambele tipuri de bilete includ toate cele trei concerte. Mâncarea, băuturile și produsele de la standuri se plătesc separat.</p>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="bilet h-100">
+                            <h3>Bilet standard</h3>
+                            <p class="pret-bilet">60 lei</p>
+                            <p class="mb-0">Acces la toate concertele din 17 iulie, în limita locurilor disponibile.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="bilet h-100">
+                            <span class="badge text-bg-warning mb-2">Reducere de 20 lei</span>
+                            <h3>Bilet pentru studenți</h3>
+                            <p class="pret-bilet">40 lei</p>
+                            <p class="mb-0">Acces la toate concertele, cu legitimația de student valabilă.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-12 col-md-6">
+                        <h3>De unde cumperi biletul?</h3>
+                        <p>Casa de bilete se află la intrarea dinspre Cluj Arena și este deschisă pe 17 iulie, între 17:00 și 22:00. Poți plăti cu numerar sau cu cardul, în limita locurilor disponibile.</p>
+                        <p>La intrare primești o brățară. Păstreaz-o la mână până la finalul serii ca să poți ieși și reveni în zona festivalului.</p>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <h3>Ce poți aduce în parc?</h3>
+                        <ul>
+                            <li>Un rucsac mic și o pătură pentru zona de relaxare.</li>
+                            <li>O pelerină pentru ploaie. Umbrelele deschise pot bloca vederea spre scenă.</li>
+                            <li>O sticlă reutilizabilă din plastic pe care o poți umple gratuit la punctul de apă.</li>
+                        </ul>
+                        <p>Pentru întrebări despre acces, consultă <a href="#contact">secțiunea de contact</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie cu patru coloane pe ecran mare și redimensionare pe mobil. -->
+        <section id="galerie" class="sectiune sectiune-alternativa">
+            <div class="container">
+                <h2>Galerie foto</h2>
+                <p>O selecție de fotografii de concert care ne-au inspirat pentru prima ediție Ecou Fest. Apasă pe o fotografie pentru a o vedea la dimensiunea originală.</p>
+                <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+                    <div class="col"><a href="imagini/audience4.jpg" target="_blank" rel="noopener"><img src="imagini/audience4.jpg" alt="Inimă formată din mâini în public" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/chitarist2.jpg" target="_blank" rel="noopener"><img src="imagini/chitarist2.jpg" alt="Chitarist în lumini mov" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/audience5.jpg" target="_blank" rel="noopener"><img src="imagini/audience5.jpg" alt="Razele reflectoarelor deasupra mulțimii" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/artist-dj.jpg" target="_blank" rel="noopener"><img src="imagini/artist-dj.jpg" alt="DJ în timpul concertului" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/audience3.jpg" target="_blank" rel="noopener"><img src="imagini/audience3.jpg" alt="Mâini ridicate în fața scenei" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/concert.jpg" target="_blank" rel="noopener"><img src="imagini/concert.jpg" alt="Siluete pe scenă în lumină aurie" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/audience2.jpg" target="_blank" rel="noopener"><img src="imagini/audience2.jpg" alt="Mulțimea adunată la un festival" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                    <div class="col"><a href="imagini/audience6.jpg" target="_blank" rel="noopener"><img src="imagini/audience6.jpg" alt="Atmosfera din public" class="img-fluid galerie-foto" loading="lazy"></a></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="sectiune">
+            <div class="container">
+                <h2>Contact</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <h3>Unde ne găsești?</h3>
+                        <p>Parcul Central „Simion Bărnuțiu”, Cluj-Napoca, pe aleea de lângă lac. Caută steagurile portocalii Ecou Fest la intrarea dinspre Cluj Arena.</p>
+                        <p>Dacă vii cu bicicleta, o poți lăsa la rastelul de lângă casa de bilete. Pentru accesul fără trepte, urmează aleea principală până la punctul de informare.</p>
+                        <h3>Obiecte pierdute</h3>
+                        <p>În ziua festivalului, vino la punctul de informare între 17:00 și 00:00. După festival, descrie obiectul și locul unde l-ai văzut ultima dată într-un mesaj către echipă.</p>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <h3>Contactează echipa</h3>
+                        <ul class="lista-contact list-unstyled">
+                            <li><i class="bi bi-envelope" aria-hidden="true"></i> Program și acces: <a href="mailto:contact@ecoufest.example">contact@ecoufest.example</a></li>
+                            <li><i class="bi bi-envelope" aria-hidden="true"></i> Voluntari: <a href="mailto:voluntari@ecoufest.example">voluntari@ecoufest.example</a></li>
+                            <li><i class="bi bi-envelope" aria-hidden="true"></i> Presă: <a href="mailto:presa@ecoufest.example">presa@ecoufest.example</a></li>
+                        </ul>
+                        <p>Vrei să fii voluntar? Trimite-ne până pe 1 iulie numele tău, intervalul în care ești disponibil și activitatea preferată. Avem nevoie de ajutor la intrare, la standul de informații și în zona de relaxare.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="subsol">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-12 col-md-4">
+                    <a class="logo" href="index.html"><i class="bi bi-soundwave" aria-hidden="true"></i> ECOU<span>FEST</span></a>
+                    <p class="mt-2 mb-0">© 2027 Ecou Fest</p>
+                    <p class="mb-0 nota">Festival fictiv • proiect universitar</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="mb-1">Parcul Central, Cluj-Napoca</p>
+                    <p class="mb-0"><a href="mailto:contact@ecoufest.example">contact@ecoufest.example</a></p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="mb-2">Distribuie festivalul</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-start social">
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Frovecyber.github.io%2FFestival%2F" target="_blank" rel="noopener noreferrer" aria-label="Distribuie pe Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/?text=https%3A%2F%2Frovecyber.github.io%2FFestival%2F" target="_blank" rel="noopener noreferrer" aria-label="Distribuie pe WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Frovecyber.github.io%2FFestival%2F" target="_blank" rel="noopener noreferrer" aria-label="Distribuie pe LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>
